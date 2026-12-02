@@ -1,4 +1,5 @@
 import random
+import time
 
 n1 = random.randint(1, 9)
 n2 = random.randint(1, 9)
@@ -7,6 +8,11 @@ n4 = random.randint(1, 9)
 n5 = random.randint(1, 9)
 
 answer = n1, n2, n3, n4 ,n5
+
+print("간단한 숫자 맞추기 게임입니다\n")
+time.sleep(1)
+print("형식은 ○○○○○로 입력해주세요\n")
+time.sleep(1)
 
 for i in range(10):
     num = input("숫자 입력: ")
